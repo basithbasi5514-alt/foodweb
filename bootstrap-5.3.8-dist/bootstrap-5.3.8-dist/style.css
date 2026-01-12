@@ -1,0 +1,12 @@
+img.slide{
+    object-fit: cover;
+height: 700px;
+
+}
+.card-img{
+ height: 200px;
+ object-fit: cover;
+} 
+body{
+    background-color: aquamarine;
+}
